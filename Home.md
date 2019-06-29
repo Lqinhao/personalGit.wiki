@@ -83,17 +83,17 @@
     }
 # String类型时间戳转UTC时间（yyyy-MM-dd'T'HH:mm:ss.sss'Z'）
     public static void main(String[] args){
-	1.先将String类型的长时间戳转换为long类型
-	Long time=Long.valueOf(startTime);
-	Instant instant=Instant.ofEpochMilli(time);
-	LocalDateTime localDateTime=LocalDateTime.ofInstant(instant,ZoneId.systemDefault());
-	2.localDateTime适用于针对时间的加减法操作,直接操作到年月日
-	localDateTime = localDateTime.plusDays();
-	localDateTime = localDateTime.plusMonths();
-	localDateTime = localDateTime.plusYears();
-	3.将localDateTime转换为zonedDateTime可直接转换为UTC时间
-	ZonedDateTime zonedDateTime=localDateTime.atZone(ZoneId.systemDefault()).withZoneSameInstant(ZoneOffset.UTC);
-	String utcStr=zonedDateTime.toString();
+        1.先将String类型的长时间戳转换为long类型
+        Long time=Long.valueOf(startTime);
+        Instant instant=Instant.ofEpochMilli(time);
+        LocalDateTime localDateTime=LocalDateTime.ofInstant(instant,ZoneId.systemDefault());
+        2.localDateTime适用于针对时间的加减法操作,直接操作到年月日
+        localDateTime = localDateTime.plusDays();
+        localDateTime = localDateTime.plusMonths();
+        localDateTime = localDateTime.plusYears();
+        3.将localDateTime转换为zonedDateTime可直接转换为UTC时间
+        ZonedDateTime zonedDateTime=localDateTime.atZone(ZoneId.systemDefault()).withZoneSameInstant(ZoneOffset.UTC);
+        String utcStr=zonedDateTime.toString();
     }
 	
 	
