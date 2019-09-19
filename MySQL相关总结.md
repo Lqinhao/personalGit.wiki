@@ -44,3 +44,21 @@
 		
 	concat_ws(separator,str1,str2,…): 第一个参数指定分隔符，分隔符不能为null，如果为null，返回值为null。
 
+# MySQL引擎的区别:
+   myisam与innodb的区别:
+    1、InnoDB支持事物，而MyISAM不支持事物
+    2、InnoDB支持行级锁，而MyISAM支持表级锁
+    3、InnoDB支持MVCC, 而MyISAM不支持
+    4、InnoDB支持外键，而MyISAM不支持
+    5、InnoDB不支持全文索引，而MyISAM支持。
+    6、InnoDB不能通过直接拷贝表文件的方法拷贝表到另外一台机器， myisam 支持
+    7、InnoDB表支持多种行格式， myisam 不支持
+    8、InnoDB是索引组织表， myisam 是堆表
+  innodb引擎的4大特性
+    1.插入缓冲（insert buffer)
+    2.二次写(double write)
+    3.自适应哈希索引(ahi)
+    4.预读(read ahead)
+
+
+
