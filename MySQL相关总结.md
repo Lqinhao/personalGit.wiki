@@ -60,5 +60,17 @@
     3.自适应哈希索引(ahi)
     4.预读(read ahead)
 
-
-
+## MysQL保留几位小数的4中方法
+       1、round（x,d）:用于数据x的四舍五入,round(x),即round（x,0）,也就是默认d为0。其中，d可以为负数，此时表示指定小数点左边的d为整数位为0，小数位均为0。
+       2、truncate（x,d）：函数返回被舍去至小数点后d位的数字x。若d为0，则结果不带有小数点或不带有小数部分；若d为负数，则截去（归零）x小数点左起第d位开始后面所有低位的值。
+       3、format（x,d）：强制把数字x保留d为小数，整数部分超过三位的时候以逗号分隔，并且返回的结果是string类型的
+       4、convert（num,type）：类型转换，相当于截取
+          type:
+            binary：二进制，铜带binary前缀的效果；
+            char()：字符型，可带参数；
+            date  ：日期；
+            time  ：时间；
+            datetime：日期时间型；
+            decimal：浮点数； convert(num,decimal(10,2))
+            signed：整数；
+            unsigned：无符号整数；
