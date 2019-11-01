@@ -74,3 +74,7 @@
             decimal：浮点数； convert(num,decimal(10,2))
             signed：整数；
             unsigned：无符号整数；
+
+## MySQL中String类型和日期Date类型之间的相互转化函数：
+      str_to_date(date,’%Y-%m-%d %H:%i:%s’) String字符串 转 Date;
+      date_format(date,’%Y-%m-%d %H:%i:%s’) Date 转 String字符串
